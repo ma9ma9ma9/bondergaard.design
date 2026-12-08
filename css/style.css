@@ -929,6 +929,21 @@ body.loaded .main {
   }
 }
 
+/* Links inside About text: subtle underline, like the project pages */
+.about__text a {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+  text-decoration-color: rgba(245, 245, 245, 0.5);
+  transition: text-decoration-color 0.2s;
+}
+
+.about__text a:hover { text-decoration-color: var(--white); }
+
+.about__text a:focus-visible {
+  outline: 2px solid #99cfff;
+  outline-offset: 3px;
+}
+
 .about__text--lead {
   font-size: clamp(18px, 2.5vw, 24px);
   color: var(--white);
